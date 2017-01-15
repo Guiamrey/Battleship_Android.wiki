@@ -14,11 +14,13 @@ La matriz sera un array tridimensional, donde cada dimensión representara lo si
 * Segunda dimensión.
     * Columnas del tablero.
 * Tercera dimensión.
-    * Indice 0: definirá los barcos en el tablero, por ahora 0 agua 1 barco, probablemente sea necesario definir mas valores, por ej. 
-        * 0 agua
-        * 1 submarino (si lo hay)
-        * 2, 3 y 4 fragatas
-        * Etc.
+    * Indice 0: define los barcos en el tablero, por ahora 0 agua 1 barco, probablemente sea necesario definir mas valores, por ej. 
+        * 0: agua
+        * 2: destructor (2 casillas)
+        * 3: buque 1 (3 casillas)
+        * 4: buque 2 (3 casillas)
+        * 5: acorazado (4 casillas)
+        * 6: portaaviones (5 casillas)
         
      Será necesario asignar varios valores para un mismo tipo de barco para poder distinguir uno de otro en el caso de que se sitúen de forma adyacente.
     * Indice 1: definirá el estado de la casilla en el tablero, no disparado/disparado 0/1 false/true.
