@@ -1,4 +1,4 @@
-# Bienvenidos a Android-inteligence-battleship wiki!
+# Bienvenidos a Battleship_Android wiki!
 
 Esta wiki servirá para ir comentando todas las decisiones de diseño relevantes y así tenerlas en un único lugar.
 
